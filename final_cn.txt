@@ -27092,6 +27092,7 @@ cn-zhentai.com
 cn-zhongrui.com
 cn.bing.com
 cn.bing.net
+cn.download.nvidia.com
 cn.eset.com
 cn.mm.bing.net
 cn.net
@@ -46336,6 +46337,7 @@ gstarcad.com
 gstatic-cn.com
 gstatic.com
 gstonegames.com
+gstore.val.manlaxy.com
 gstv.com.cn
 gstxf.com.cn
 gstyg.com

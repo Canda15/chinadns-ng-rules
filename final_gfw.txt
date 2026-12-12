@@ -624,6 +624,7 @@ business.page
 businessinsider.com
 businesstoday.com.tw
 busu.org
+buygpt.pro
 buzzorange.com
 buzzsprout.com
 bvpn.com
@@ -866,6 +867,7 @@ codeshare.io
 codeskulptor.org
 cofacts.tw
 coffeemanga.to
+cohere.com
 coinbase.com
 coinbene.com
 coinex.com

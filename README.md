@@ -2,13 +2,13 @@
 
 自动聚合多个源的域名列表 (CN直连 / GFW被墙)。
 
-- **上次更新**: 2026-12-27 23:33:39
+- **上次更新**: 2026-12-29 02:51:42
 
 ## 📊 汇总统计
 
 | 类型 | 文件名 | 规则总数 | 文件大小 |
 | :--- | :--- | :--- | :--- |
-| **CN (直连)** | **final_cn.txt** | **129667** | **1.6M** |
+| **CN (直连)** | **final_cn.txt** | **237408** | **3.6M** |
 | **GFW** | **final_gfw.txt** | **4575** | **64K** |
 
 ## 📂 详细来源文件
@@ -20,7 +20,7 @@
 | Felixonmars | cn-dnsmasq-china-list.txt | 107611 | 1.3M |
 | Pexcn | cn-chinadns-ng.txt | 107770 | 1.3M |
 | Xmdhs | cn-ext-chnlist.txt | 30200 | 364K |
-| Loyal (Direct) | cn-v2ray-direct.txt | 108097 | 1.3M |
+| Loyal (Direct) | cn-v2ray-direct.txt | 108594 | 2.1M |
 | Loyal (China) | cn-v2ray-china.txt | 107611 | 1.3M |
 | Loyal (Google) | cn-v2ray-googlecn.txt | 59 | 4.0K |
 | ACL4SSR | cn-acl4ssr-clash.txt | 617 | 8.0K |
